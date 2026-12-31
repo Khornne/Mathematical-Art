@@ -1,6 +1,6 @@
 # Mathematical Art
 
-"When you understand things, there's no more magic." - Tim Burners-Lee
+_"When you understand things, there's no more magic." - Tim Burners-Lee_
 
 This repo is where I will explore mathematical formuals and alorithims to show the art in its comlexity.
 
