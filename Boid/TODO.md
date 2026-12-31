@@ -1,2 +1,0 @@
-- [ ] Learn about Boid Flock Simulation
-- [ ] Implement the first movment of boid
