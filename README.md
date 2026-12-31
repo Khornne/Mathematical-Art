@@ -9,6 +9,10 @@ This repo is where I will explore mathematical formuals and alorithims to show t
 I am doing this to explore fun concepts behind math and deepen my understanding. This will mainly be recreational
 all for fun. If you found this I hope this may help you if you ever decide to create something similar!
 
+### Requirements
+
+I will mainly be using raylib, make, and C in this repo.
+
 ### TODO
 
 Fractal Tree:
