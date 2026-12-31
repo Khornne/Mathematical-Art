@@ -2,7 +2,7 @@
 
 _"When you understand things, there's no more magic." - Tim Burners-Lee_
 
-This repo is where I will explore mathematical forimlas and algorithms to show the art in its complexity.
+This repo is where I will explore mathematical formulas and algorithms to show the art in its complexity.
 
 ### Overview
 
